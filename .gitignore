@@ -1,0 +1,9 @@
+# Ignorar a planilha de clientes
+FiltroClientes (1).xlsx
+
+# Ignorar o ambiente virtual
+.venv/
+__pycache__/
+
+# Ignorar arquivos de log ou temporários
+*.log
